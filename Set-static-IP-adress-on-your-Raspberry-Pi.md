@@ -1,5 +1,4 @@
-To set a static IP address we have to modify the dhcpdc.conf file. It took me a while to understand that since early 2015 on the new rasbian version we don’t configure a static IP address in etc/network/interfaces anymore..
-
+To set a static IP address we have to modify the dhcpdc.conf file. 
 ### The correct way now is then
 `sudo nano /etc/dhcpcd.conf`
 

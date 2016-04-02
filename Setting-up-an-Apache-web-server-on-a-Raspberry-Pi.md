@@ -1,4 +1,4 @@
-#SETTING UP AN APACHE WEB SERVER ON A RASPBERRY PI
+#Setting up an Apache web server on a Raspberry Pi
 
 ##INSTALL APACHE
 `sudo apt-get install apache2 -y`

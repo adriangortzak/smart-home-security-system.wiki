@@ -1,4 +1,4 @@
-To set a static IP address we have to modify the dhcpdc.conf file. 
+To set a static IP address we have to modify the dhcpcd.conf file. 
 ### The correct way now is then
 `sudo nano /etc/dhcpcd.conf`
 

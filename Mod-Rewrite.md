@@ -22,5 +22,7 @@
 
 `sudo chmod g+s -R /var/www`
 
+`sudo a2enmod rewrite`
+
 ## Reset your apache server
 `sudo /etc/init.d/apache2 restart`

@@ -1,12 +1,12 @@
 ## This module allow urls rewriting. To enable it
 `sudo a2enmod rewrite`
 ## Allow Override
-###### The mod-rewrite wil not work correclty if you don’t allow override on the www directory.
-`sudo nano /etc/apache2/apache2.conf`
-###### And change AllowOverride None to AllowOverride All
+###### The mod-rewrite wil not work correclty if you don’t allow override on the SmartHomeSecuritySystem directory.
+`sudo nano /etc/apache2/sites-enabled/000-default.conf`
+###### Change AllowOverride None to AllowOverride All
 
 ```
-<Directory /var/www/>
+<Directory /srv/SmartHomeSecuritySystem/web/LarmWebServer/public>
  Options Indexes FollowSymLinks
  AllowOverride All
  Require all granted
@@ -15,14 +15,12 @@
 
 ## Give www-data the ownership of the document root
 ###### Set owner
-`sudo chown -R www-data:www-data /var/www/`
+`sudo chown -R www-data:www-data /srv/SmartHomeSecuritySystem/web/`
 
 ###### Set editing rights
-`sudo chmod g+rw -R /var/www`
+`sudo chmod g+rw -R /srv/SmartHomeSecuritySystem/web`
 
-`sudo chmod g+s -R /var/www`
-
-`sudo a2enmod rewrite`
+`sudo chmod g+s -R /srv/SmartHomeSecuritySystem/web`
 
 ## Reset your apache server
 `sudo /etc/init.d/apache2 restart`
